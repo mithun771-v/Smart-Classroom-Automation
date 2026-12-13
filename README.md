@@ -96,3 +96,15 @@ This repository contains the Arduino source code and project documentation for t
 Controller: ESP32-C3 Super Mini
 Programming Platform: Arduino IDE
 Project Domain: Embedded Systems and Automation
+
+
+
+13. Hardware Prototype
+
+The following image shows our Smart Classroom Fan and Light Automation hardware prototype.
+
+The prototype consists of an ESP32-C3 controller, sensors, a relay module, a DC fan and an LED light. These components work together to demonstrate automatic classroom appliance control.
+
+Project Hardware Setup
+
+"Smart Classroom Automation Hardware" (project-hardware.jpg)
